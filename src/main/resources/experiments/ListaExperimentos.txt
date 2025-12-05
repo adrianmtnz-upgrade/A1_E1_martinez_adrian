@@ -1,0 +1,100 @@
+Experimento de la Doble Rendija
+Experimento de la Jaula de Faraday
+Experimento de Teoría de Cuerdas (simulación)
+Experimento Efecto Casimir
+Experimento Efecto Fotoeléctrico
+Experimento de Cavendish
+Experimento de la Caída Libre
+Experimento de Interferencia de Young
+Experimento de Dilatación Térmica
+Experimento de Electromagnetismo de Oersted
+Experimento de Resonancia Magnética
+Experimento de Fricción y Coeficientes
+Experimento de Tiro Parabólico
+Experimento de Momento Angular
+Experimento de Inducción de Faraday
+Experimento de Superconductividad
+Experimento de Levitación Magnética
+Experimento de Turbulencias en Fluidos
+Experimento de Flujo Laminar
+Experimento de Viscosidad de Líquidos
+Experimento de Circuito RC
+Experimento de Circuito RL
+Experimento de Circuito RLC
+Experimento de Velocidad del Sonido
+Experimento de Refracción en Prismas
+Experimento de Lentes Convergentes
+Experimento de Lentes Divergentes
+Experimento de Óptica Geométrica
+Experimento de Difracción en Redes
+Experimento de Polarización de Luz
+Experimento de Energía Solar
+Experimento de Panel Fotovoltaico
+Experimento de Motor Stirling
+Experimento de Ciclo Otto (simulación)
+Experimento de Ciclo Diesel (simulación)
+Experimento de Cohete de Agua
+Experimento de Cohete de Alcohol
+Experimento de Presión Hidrostática
+Experimento de Principio de Arquímedes
+Experimento de Tensión Superficial
+Experimento de Capilaridad
+Experimento de Electroforesis
+Experimento de Difusión en Gases
+Experimento de Osmosis
+Experimento de Reacción Redox
+Experimento de Termólisis
+Experimento de Reacción Oscilante Belousov-Zhabotinsky
+Experimento de Cristalización
+Experimento de Sublimación
+Experimento de Destilación Simple
+Experimento de Destilación Fraccionada
+Experimento de Cromatografía
+Experimento de Cinética Química
+Experimento de Equilibrio Químico
+Experimento de pH y Acidez
+Experimento de Conductividad Eléctrica en Soluciones
+Experimento de Electroquímica
+Experimento de Célula Galvánica
+Experimento de Célula Electrolítica
+Experimento de Enzimas en Catálisis
+Experimento de Fermentación
+Experimento de Cultivo de Bacterias (simulado)
+Experimento de Genética Mendeliana
+Experimento de Selección Natural
+Experimento de Mutaciones Genéticas (simulado)
+Experimento de ADN y Electróforos
+Experimento de Microscopia
+Experimento de Fotosíntesis
+Experimento de Respiración Celular
+Experimento de Filtración
+Experimento de Separación de Mezclas
+Experimento de Presión Atmosférica
+Experimento de Bomba de Vacío (simulación)
+Experimento de Magnetismo en Materiales
+Experimento de Curva de Esfuerzo-Deformación
+Experimento de Elasticidad
+Experimento de Carga y Descarga Capacitor
+Experimento de Colisión Elástica
+Experimento de Colisión Inelástica
+Experimento de Movimiento Armónico Simple
+Experimento de Péndulo Simple
+Experimento de Péndulo Físico
+Experimento de Péndulo Caótico
+Experimento de Resonancia Mecánica
+Experimento de Efecto Doppler
+Experimento de Inercia Rotacional
+Experimento de Torque y Palancas
+Experimento de Conservación de la Energía
+Experimento de Termodinámica (1ª ley)
+Experimento de Termodinámica (2ª ley)
+Experimento de Conversión Energética
+Experimento de Radiación de Cuerpo Negro
+Experimento de Desintegración Radioactiva (simulado)
+Experimento de Cámara de Niebla (simulado)
+Experimento de Acelerador de Partículas (simulado)
+Experimento de Espectroscopia
+Experimento de Líneas de Emisión
+Experimento de Radar y Ondas de Radio (simulado)
+Experimento de Propulsión Iónica (simulado)
+Experimento de Control PID (simulación)
